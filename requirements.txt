@@ -1,0 +1,6 @@
+numpy>=1.23
+matplotlib>=3.8
+torch==2.3.1+cu121 --extra-index-url https://download.pytorch.org/whl/cu121
+triton==2.1.0
+# (optional) if you want to import arp-kernel instead of the inline kernel:
+# arp-kernel @ git+https://github.com/<you>/arp-kernel@v0.1.0
